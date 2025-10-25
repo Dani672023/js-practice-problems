@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Practice Problems</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 30px;
+      line-height: 1.6;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .output {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+    code {
+      color: #007acc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript Practice Problems - Answers</h1>
+  <div class="output" id="output"></div>
+
+  <script>
+    let result = "";
+
+    // 1. Print numbers from 1 to 10
+    result += "1. Numbers from 1 to 10:\\n";
+    for (let i = 1; i <= 10; i++) {
+      result += i + " ";
+    }
+    result += "\\n\\n";
+
+    // 2. Sum of an array
+    function sumArray(arr) {
+      return arr.reduce((sum, num) => sum + num, 0);
+    }
+    result += "2. Sum of [1,2,3,4,5]: " + sumArray([1, 2, 3, 4, 5]) + "\\n\\n";
+
+    // 3. Largest number
+    function findLargest(arr) {
+      return Math.max(...arr);
+    }
+    result += "3. Largest in [10,5,8,22,3]: " + findLargest([10, 5, 8, 22, 3]) + "\\n\\n";
+
+    // 4. Even or Odd
+    function isEvenOrOdd(num) {
+      return num % 2 === 0 ? "Even" : "Odd";
+    }
+    result += "4. 7 is: " + isEvenOrOdd(7) + "\\n\\n";
+
+    // 5. Reverse string
+    function reverseString(str) {
+      return str.split("").reverse().join("");
+    }
+    result += "5. Reverse of 'hello': " + reverseString("hello") + "\\n\\n";
+
+    // 6. Merge arrays
+    const a = [1, 2];
+    const b = [3, 4];
+    const merged = [...a, ...b];
+    result += "6. Merged arrays: [" + merged.join(", ") + "]\\n\\n";
+
+    // 7. Even numbers using filter
+    const numbers = [1, 2, 3, 4, 5, 6];
+    const evenNumbers = numbers.filter(num => num % 2 === 0);
+    result += "7. Even numbers: [" + evenNumbers.join(", ") + "]\\n\\n";
+
+    // 8. Template literal
+    const name = "Alice";
+    const msg = `Hello ${name}, welcome!`;
+    result += "8. Template literal: " + msg + "\\n\\n";
+
+    // 9. Arrow function
+    const greet = name => `Hello, ${name}`;
+    result += "9. Arrow function greet('Bob'): " + greet("Bob");
+
+    // Show all output
+    document.getElementById("output").innerText = result;
+  </script>
+
+</body>
+</html>
